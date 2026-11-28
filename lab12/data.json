@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Основы Python",
+    "category": "лекция",
+    "amount": 2,
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Работа со словарями",
+    "category": "практика",
+    "amount": 3,
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Лабораторная по коллекциям",
+    "category": "лабораторная",
+    "amount": 4,
+    "completed": false
+  }
+]
